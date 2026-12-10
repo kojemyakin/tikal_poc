@@ -1,1 +1,1 @@
-delivery report marker revised
+delivery report marker
